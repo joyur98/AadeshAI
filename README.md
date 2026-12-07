@@ -103,13 +103,10 @@ Contributions are welcome. Fork it, make a branch, and open a pull request. If y
 
 ## Team
 
-Built at Kathmandu University by:
+Built by:
 
-- Name 1
-- Name 2
-- Name 3
-- Name 4
-
-## License
-
-MIT, see the LICENSE file.
+- Ruyoj KC
+- Aayush KC
+- Anwesh Humagain
+- Anuratt Niraula
+- Tosin Lamichhane
